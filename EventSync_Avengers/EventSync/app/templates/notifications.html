@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block content %}<div class="eyebrow">PERSONAL FEED</div><h1>Notifications</h1><div class="glass panel">{% for n in items %}<div class="list-row"><span>{{ n.message }}</span><small>{{ n.created_at }}</small></div>{% else %}<p class="muted">You're all caught up.</p>{% endfor %}</div>{% endblock %}
