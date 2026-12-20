@@ -1,0 +1,20 @@
+EVENTSYNC ORGANIZER ACCOUNT SETUP (Render - no VS Code)
+
+This updated build can create an Organizer account securely from Render environment variables.
+Do NOT add an Organizer role option to public Hero registration.
+
+After updating the project files in your GitHub repository and redeploying the Render Web Service:
+
+1. Open https://dashboard.render.com/
+2. Select your EventSync Web Service (not the PostgreSQL database).
+3. Open Environment.
+4. Add these three environment variables:
+   EVENTSYNC_ORGANIZER_EMAIL = your chosen organizer email
+   EVENTSYNC_ORGANIZER_NAME = your chosen display name
+   EVENTSYNC_ORGANIZER_PASSWORD = a new password of at least 12 characters
+5. Save Changes / redeploy the service.
+6. Open the website login page and use the email/password you set above.
+
+Keep the password private. If the email already exists as a Hero user, this setup adds Organizer role to that user; the password remains unchanged. If the email is new, it creates the account and assigns Organizer role.
+
+This does not add an Organizer choice to public signup. Organizer access is controlled by the private Render environment settings.

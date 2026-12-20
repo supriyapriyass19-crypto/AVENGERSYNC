@@ -1,0 +1,1 @@
+Migration directory reserved for Flask-Migrate/Alembic revisions. After installing dependencies, initialize with: flask --app run.py db init; then flask --app run.py db migrate -m "initial schema"; flask --app run.py db upgrade.
